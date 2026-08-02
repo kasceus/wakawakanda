@@ -1,0 +1,5 @@
+-----------------------------------------------------------------------------------------------------------------------
+version: 0.0.001-alpha
+Date: 7. 29. 2026
+  Info:
+    - Created initial files and structure, and began planning mod.

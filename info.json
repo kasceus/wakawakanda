@@ -1,0 +1,14 @@
+{
+  "name": "Wakawakanda",
+  "version": "0.0.001",
+  "title": "WakaWakanda",
+  "author": "kasceus",
+  "contact": "info@phantom-computers.com",
+  "homepage": "http://phantom-computers.com",
+  "description": "The once unspotted moon tidally locked behind Volcanus, WakaWakanda is a mysterious planet holding many new and wonderous discoveries. The technologies of Wakawakanda will completely change the way you play Factorio, and will make your factory more efficient than ever before.",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0",
+    "space-age",
+    "? quality >= 2.1.0"
+  ]
+}
