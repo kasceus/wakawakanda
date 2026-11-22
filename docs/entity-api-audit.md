@@ -30,9 +30,13 @@ Audit method:
   - API status: valid for `RailSupportPrototype`
 
 - PASS: `prototypes/entity/hover_rail.lua`
-  - Clone source: `straight-rail/straight-rail`
-  - Modified fields: none (clone-only)
-  - API status: valid for `StraightRailPrototype`
+  - Clone sources: concrete straight, curved-A/B, half-diagonal, elevated, and legacy rail prototypes
+  - Modified fields: entity `name`, `localised_name`, `minable.result`, `minable.results`
+  - API status: valid for the corresponding `RailPrototype` children
+  - Rail planner's `rails` list and `support` reference the Wakawakanda prototypes
+- PASS: `prototypes/item/logistics/hover_rail.lua`
+  - Modified fields: rail planner `rails`, `support`, and `place_result`
+  - API status: valid for `RailPlannerPrototype`
 
 - PASS: `prototypes/entity/maglev_cargo_wagon.lua`
   - Clone source: `cargo-wagon/cargo-wagon`

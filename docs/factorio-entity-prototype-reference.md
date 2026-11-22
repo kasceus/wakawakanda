@@ -35,9 +35,17 @@ Doc: https://lua-api.factorio.com/latest/prototypes/RailRampPrototype.html
 Doc: https://lua-api.factorio.com/latest/prototypes/RailSupportPrototype.html
 - No custom fields modified in this repo; clone-only pattern is valid.
 
-### StraightRailPrototype
-Doc: https://lua-api.factorio.com/latest/prototypes/StraightRailPrototype.html
-- No custom fields modified in this repo; clone-only pattern is valid.
+### RailPrototype
+Docs:
+- https://lua-api.factorio.com/latest/prototypes/RailPrototype.html
+- https://lua-api.factorio.com/latest/prototypes/RailPlannerPrototype.html
+
+- The rail planner's `rails` array must name the rail entities that it places; retaining the base array makes a custom rail planner place base-game rails.
+- Wakawakanda clones the concrete straight, curved-A/B, half-diagonal, elevated, and legacy rail prototypes when available.
+- The planner's `rail-ramp` entry maps to the cloned `wakawakanda-hover-elevator`.
+- The planner's `place_result` points to the custom straight rail for direct placement.
+- Each cloned rail is minable into `wakawakanda-hover-rail`; `minable.results` is cleared so the inherited base-game result cannot override it.
+- The cloned planner's `support` field points to `wakawakanda-hover-rail-support`.
 
 ### CargoWagonPrototype
 Doc: https://lua-api.factorio.com/latest/prototypes/CargoWagonPrototype.html
@@ -99,4 +107,4 @@ Doc: https://lua-api.factorio.com/latest/prototypes/RoboportPrototype.html
 ## Known compatibility notes (Factorio 2.x)
 
 - Rail item prototypes are under `data.raw["rail-planner"]`, not `data.raw["rail"]`.
-- Rail entity cloning should use concrete rail entity types (for example `straight-rail`) rather than `rail`.
+- Rail entity prototypes use concrete type names (for example `straight-rail` and `curved-rail-a`); there is no generic `rail` entity type to clone.

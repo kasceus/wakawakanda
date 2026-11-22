@@ -1,5 +1,8 @@
 local runtime_modules = require("scripts.script_loader")
-
+-- In control.lua (runtime stage)
+if not script.active_mods["space-age"] then
+  return
+end
 local function dispatch(handler_name, event)
 	for _, module in pairs(runtime_modules) do
 		local handler = module[handler_name]

@@ -1,6 +1,6 @@
 local Helpers = {}
 
-function Helpers.clone_entity(entity_type, source_name, new_name, icon, minable_result)
+function Helpers.clone_entity(entity_type, source_name, new_name, icon, minable_result, localised_name)
     local source_group = data.raw[entity_type]
     if not source_group or not source_group[source_name] then
         return nil
@@ -15,10 +15,15 @@ function Helpers.clone_entity(entity_type, source_name, new_name, icon, minable_
 
     if minable_result then
         prototype.minable = prototype.minable or {mining_time = 0.5}
+        prototype.minable.results = nil
         prototype.minable.result = minable_result
 
         -- Keep entity display text aligned with the item players place.
         prototype.localised_name = {"item-name." .. minable_result}
+    end
+
+    if localised_name then
+        prototype.localised_name = localised_name
     end
 
     return prototype

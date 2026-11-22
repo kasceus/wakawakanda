@@ -8,7 +8,7 @@ vibrum.name = "wakawakanda-vibrum-ore"
 vibrum.minable = vibrum.minable or {}
 vibrum.minable.result = "wakawakanda-vibrum"
 vibrum.category = "basic-solid"
-vibrum.icon = "__Wakawakanda__/graphics/icons/uranium-ore.png"
+vibrum.icon = "__Wakawakanda__/graphics/icons/vibrum-ore.png"
 vibrum.icons = nil
 
 if vibrum.stages and vibrum.stages.sheet then
